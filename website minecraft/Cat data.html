@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out");
+            setTimeout(() => {
+                window.location.href = "Friendly.html";
+            }, 500); 
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image13.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Cat
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image39.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Cat</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    แมวถูกเพิ่มเข้ามาใน Minecraft 1.2.1 ในวันที่ 1 พฤษภาคม 2012 พร้อมกับการอัปเดตที่ให้ผู้เล่นสามารถมีสัตว์เลี้ยง เช่น หมา (Wolf) และ แมว ซึ่งทั้งสองชนิดนี้สามารถเลี้ยงดูและทำให้เป็นมิตรกับผู้เล่นได้
+แมวใน Minecraft มีลักษณะคล้ายกับแมวบ้านในชีวิตจริง โดยมีการเพิ่มท่าทางที่ทำให้มันดูน่ารักและมีความสามารถในการไล่หนู (Creeper) ซึ่งเป็นจุดเด่นของแมวในเกม 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    ผู้เล่นสามารถเลี้ยงแมวได้โดยการใช้ ปลาดิบ (Raw Fish) หรือ ปลาต้ม (Cooked Fish) ในการทำให้แมวเป็นมิตร
+เมื่อแมวได้รับอาหารจนมันเป็นมิตรแล้ว มันจะติดตามผู้เล่นไป และสามารถนั่งหรือนอนในที่ที่ผู้เล่นต้องการได้
+แมวมีความสามารถในการ ขับไล่ครีเปอร์ (Creeper) โดยครีเปอร์จะไม่เข้าใกล้แมว เพราะแมวจะทำให้ครีเปอร์หนีไปเมื่ออยู่ใกล้
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

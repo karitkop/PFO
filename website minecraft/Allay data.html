@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allay</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out");
+            setTimeout(() => {
+                window.location.href = "Friendly.html";
+            }, 500);
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image13.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Allay
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image41.gif" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Allay</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Allay ถูกเปิดตัวใน Minecraft 1.19 (The Wild Update) ซึ่งเป็นม็อบที่มีลักษณะเป็น ผีเสื้อสีฟ้า มีปีกและรูปร่างคล้ายกับ ผีเสื้อ หรือ นก ที่บินได้
+Allay เป็นม็อบที่มีคุณสมบัติพิเศษในการช่วยผู้เล่นเก็บรวบรวมไอเท็ม มันสามารถช่วยเก็บไอเท็มที่ผู้เล่นทิ้งไว้ได้ โดยการหยิบและส่งมอบให้ผู้เล่น 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Allay สามารถถูกปล่อยออกมาโดยการให้ เพลงดนตรี (Note Block) เล่น ซึ่งจะทำให้มันตื่นขึ้นและเริ่มบินตามผู้เล่น
+Allay จะเก็บ ไอเท็มที่มีชนิดเดียวกัน ที่ผู้เล่นทิ้งไว้ และจะบินไปยังตำแหน่งที่ผู้เล่นอยู่เพื่อส่งมอบไอเท็มเหล่านั้น
+Allay สามารถเก็บได้ถึง 1 ประเภทของไอเท็มในแต่ละครั้ง และจะหยิบและส่งมอบไอเท็มนั้นไปให้ผู้เล่นหรือกล่องที่ผู้เล่นกำหนด
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

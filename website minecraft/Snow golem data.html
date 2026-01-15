@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow Golem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out"); 
+            setTimeout(() => {
+                window.location.href = "Friendly.html"; 
+            }, 500); 
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image13.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Snow Golem
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image40.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Snow Golem</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Snow Golem ถูกเพิ่มเข้ามาในเกมใน เวอร์ชัน 1.0.0 ในวันที่ 18 พฤศจิกายน 2011 ในการอัปเดต Minecraft Beta 1.9 ก่อนที่ Minecraft จะออกเวอร์ชันเต็ม (1.0.0)
+Snow Golem ถูกเพิ่มเข้ามาในเกมเพื่อเพิ่มความสนุกและเป็นมิตรกับผู้เล่น โดยมีการตั้งให้มันมีความคล้ายคลึงกับ Snowman ในโลกจริง 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Snow Golem ถูกใช้ในหลายสถานการณ์ เช่น การป้องกันพื้นที่จาก Creeper หรือ Zombie โดยให้มันเดินไปตามพื้นที่และสร้างหิมะเพื่อเป็นการขัดขวางศัตรู
+นักเล่นเกมบางคนใช้ Snow Golem เป็นส่วนหนึ่งของการสร้าง การป้องกัน หรือ ฐานป้องกัน สำหรับพื้นที่ที่มีศัตรูเยอะ
+Snow Golem มักจะเป็นตัวเลือกที่ผู้เล่นสร้างขึ้นมาเพื่อความสนุกและเป็นส่วนหนึ่งของการเล่นที่เน้นความบันเทิง
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

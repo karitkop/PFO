@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out"); 
+            setTimeout(() => {
+                window.location.href = "Friendly.html"; 
+            }, 500);
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image13.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Chicken
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image19.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Chicken</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Minecraft Alpha (2010-2011): ไก่ถูกเพิ่มเข้ามาใน Minecraft ครั้งแรกใน เวอร์ชัน Alpha ช่วงที่เกมยังอยู่ในช่วงพัฒนา ไก่เป็นม็อบที่ไม่มีการใช้ประโยชน์ในตอนแรกมากนัก นอกจากการเป็นสัตว์ที่สามารถฆ่าเพื่อเก็บเนื้อและขนนก
+ไก่มีลักษณะการเคลื่อนไหวที่เป็นเอกลักษณ์ คือ มันสามารถเดินไปมาได้แบบสุ่มและมักจะมีกลุ่มฝูงไก่ตามท้องฟ้า 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    แหล่งอาหาร: ไก่ให้เนื้อไก่ดิบ (Raw Chicken) และขนไก่ (Feather) ซึ่งเป็นวัสดุที่ใช้ในการทำอาหารและอุปกรณ์ต่างๆ
+การเพาะพันธุ์และฟาร์ม: ไก่สามารถถูกเลี้ยงและเพาะพันธุ์ได้อย่างง่ายดายเพื่อเพิ่มจำนวนไก่และเก็บไข่
+การใช้ไข่: ไข่ที่ไก่ออกมามีประโยชน์ทั้งในการทำอาหารหรือใช้ในฟีเจอร์บางอย่างในเกม
+ความสำคัญในการทำการเกษตร: ไก่ถือเป็นสัตว์เลี้ยงที่สำคัญสำหรับฟาร์มอาหารและวัสดุที่จำเป็นในการเล่น Minecraft
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

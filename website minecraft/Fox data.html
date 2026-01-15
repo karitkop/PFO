@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fox</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out"); 
+            setTimeout(() => {
+                window.location.href = "Friendly.html"; 
+            }, 500); 
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image13.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Fox
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image42.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Fox</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Fox ถูกเพิ่มเข้ามาใน Minecraft 1.14 ซึ่งเป็นส่วนหนึ่งของการอัปเดต Village & Pillage ที่เน้นการปรับปรุงระบบหมู่บ้านและเพิ่มม็อบใหม่ ๆ
+Fox เป็นม็อบที่พบใน Taiga Biomes เช่น Snowy Taiga หรือ Giant Tree Taiga ซึ่งเป็นสถานที่ที่เหมาะสมกับสิ่งแวดล้อมของมัน
+ฟ็อกซ์ใน Minecraft มีลักษณะที่คล้ายคลึงกับสุนัขจิ้งจอกในโลกจริง โดยมีลักษณะท่าทางที่ค่อนข้างขี้อายและมีความเร็วในการวิ่งที่สูง 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    อาหารโปรด: Fox จะชอบกิน sweet berries ซึ่งสามารถใช้เป็นอาหารในการดึงดูดฟ็อกซ์
+การเลี้ยง: Fox สามารถเลี้ยงโดยการให้ Sweet Berries เช่นเดียวกับการผสมพันธุ์ โดยจะทำให้ฟ็อกซ์มีพฤติกรรมเป็นมิตรกับผู้เล่น
+การโจมตี: Fox จะโจมตี mobs ที่เป็นศัตรู เช่น Chicken หรือ Rabbit แต่จะไม่โจมตีผู้เล่นหรือม็อบที่เป็นมิตร
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

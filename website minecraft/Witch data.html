@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Witch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out"); 
+            setTimeout(() => {
+                window.location.href = "Unfriendly.html"; 
+            }, 500); 
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image15.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Witch
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image50.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Witch</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Witch ถูกเพิ่มเข้ามาในเกมใน 1.4.2 ซึ่งเป็นส่วนหนึ่งของการอัพเดต Pretty Scary Update ซึ่งทำให้มีการเพิ่มม็อบที่มีลักษณะพิเศษและสามารถใช้เวทมนตร์ในการโจมตีหรือรักษาตัวเองได้ 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Witch เมื่อถูกฆ่าจะดรอปไอเท็มหลากหลายที่เกี่ยวข้องกับการสร้าง Potions รวมถึง:
+Glowstone Dust: ใช้ในการเพิ่มความแรงของโพชั่น
+Redstone: ใช้ในการขยายระยะเวลาในโพชั่น
+Sugar: ใช้ในการเร่งความเร็วของโพชั่น
+Gunpowder: ใช้ในการสร้าง Splash Potions หรือ Lingering Potions
+Spider Eye: ใช้ในการแปลงโพชั่นปกติเป็นโพชั่นที่มีผลข้างเคียง (เช่น Potion of Poison)
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

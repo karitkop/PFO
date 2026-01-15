@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Mobs</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+            transition: background 1s ease-in-out;
+            background: url('your-image20.png') no-repeat center center/cover;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            position: relative;
+        }
+
+        .mob-button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #333;
+            color: limegreen;
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            border: 2px solid limegreen;
+            transition: transform 0.5s, opacity 0.5s;
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .mob-button img {
+            width: 60px;
+            height: auto;
+            margin-right: 10px;
+        }
+
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto; 
+            z-index: 10; 
+        }
+
+        .hide {
+            opacity: 0;
+            transform: translateY(-50px);
+            pointer-events: none; 
+            z-index: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="mob-button show" id="passive-mob" data-page="friendly.html">
+            <img src="your-image10.png" alt="Passive Icon">
+            Friendly Mobs
+        </div>
+        <div class="mob-button hide" id="neutral-mob" data-page="neutral.html">
+            <img src="your-image12.png" alt="Neutral Icon">
+            Neutral Mobs
+        </div>
+        <div class="mob-button hide" id="hostile-mob" data-page="unfriendly.html">
+            <img src="your-image7.png" alt="Hostile Icon">
+            Hostile Mobs
+        </div>
+    </div>
+
+    <script>
+        let currentStage = 0;
+        const backgrounds = ["url('your-image20.png')", "url('your-image21.png')", "url('your-image9.png')"];
+        const buttons = [
+            document.getElementById("passive-mob"),
+            document.getElementById("neutral-mob"),
+            document.getElementById("hostile-mob")
+        ];
+
+        window.addEventListener("wheel", function(event) {
+            if (event.deltaY > 0 && currentStage < 2) {
+                buttons[currentStage].classList.remove("show");
+                buttons[currentStage].classList.add("hide");
+                currentStage++;
+            } else if (event.deltaY < 0 && currentStage > 0) {
+                buttons[currentStage].classList.remove("show");
+                buttons[currentStage].classList.add("hide");
+                currentStage--;
+            }
+
+            document.body.style.backgroundImage = backgrounds[currentStage];
+            buttons[currentStage].classList.remove("hide");
+            buttons[currentStage].classList.add("show");
+        });
+
+        document.querySelector(".container").addEventListener("click", function(event) {
+            const button = event.target.closest(".mob-button");
+            if (button && button.dataset.page) {
+                window.location.href = button.dataset.page;
+            }
+        });
+    </script>
+</body>
+</html>

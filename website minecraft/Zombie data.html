@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        /* เอฟเฟกต์จางหายเมื่อออกจากหน้านี้ */
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out"); // ใส่คลาส fade-out
+            setTimeout(() => {
+                window.location.href = "Unfriendly.html"; // เปลี่ยนหน้า
+            }, 500); // หน่วงเวลาให้ Fade-out ก่อนเปลี่ยน
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image15.png');">
+
+    <!-- ข้อความ Iron Golem ใหญ่ อยู่มุมซ้ายบน -->
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Zombie
+    </h1>
+
+    <!-- กรอบใส่รูป Iron Golem -->
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image32.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <!-- กล่องเนื้อหา -->
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Zombie</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Zombie เป็นม็อบที่ถูกเพิ่มเข้ามาใน Minecraft ตั้งแต่ เวอร์ชันแรก และเป็นหนึ่งในม็อบพื้นฐานของเกมที่มีอยู่ตั้งแต่ตอนเริ่มต้น
+มันถูกเพิ่มเข้ามาใน Minecraft Alpha (ก่อนที่เกมจะเป็นเวอร์ชันเต็ม) ในช่วงปี 2010 โดยเป็นม็อบที่มีพฤติกรรมและลักษณะคล้ายกับซอมบี้จากภาพยนตร์และวัฒนธรรมสยองขวัญ 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    เมื่อ Zombie ถูกฆ่า จะดรอปของที่สามารถนำไปใช้ประโยชน์ได้หลายอย่าง เช่น:
+
+ดรอปของที่เป็นของใช้ได้:
+Rotten Flesh (เนื้อเน่า) – ใช้ในการเลี้ยง Wolf หรือ Cat ในบางกรณี รวมถึงสามารถใช้ในการทำอาหารโดยการทำเป็น อาหารต่ำ ที่สามารถทานได้ แต่จะทำให้ผู้เล่นได้รับ ผลกระทบ Poison ชั่วคราว
+Iron Ingot (เหล็ก) – หาก Zombie ถืออาวุธเหล็กหรือมีการถือ อาวุธเหล็ก จะดรอป Iron Ingot ซึ่งสามารถนำไปใช้สร้างอุปกรณ์หรือเครื่องมือ
+Carrot (แครอท) – Zombie ที่ถือแครอทจะดรอปแครอทเมื่อมันถูกฆ่า ซึ่งสามารถใช้ในการปลูกพืชหรือทำ อาหาร
+Potato (มันฝรั่ง) – Zombie ที่ถือมันฝรั่งจะดรอปมันฝรั่งเมื่อถูกฆ่า ซึ่งสามารถใช้ในการปลูกและทำ อาหาร
+                </p>
+            </div>
+        </div>
+
+        <!-- ปุ่ม BACK -->
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

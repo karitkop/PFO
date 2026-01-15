@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheep</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out");
+            setTimeout(() => {
+                window.location.href = "Friendly.html";
+            }, 500);
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image13.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Sheep
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image35.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Sheep</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Minecraft Alpha (2010-2011): แกะถูกเพิ่มเข้ามาในเกมตั้งแต่เวอร์ชัน Alpha โดยในช่วงนั้นแกะมีบทบาทที่สำคัญในการเก็บขนสัตว์เพื่อใช้ในการ Crafting เช่น การทำเตียง (Bed) และเสื้อผ้าต่างๆ
+แกะเป็นม็อบที่พบได้ง่ายในทุ่งหญ้าและป่า และสามารถถูกเชือดเพื่อเก็บขนสัตว์ได้ ซึ่งทำให้มันเป็นแหล่งทรัพยากรที่สำคัญสำหรับผู้เล่น 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    แหล่งของขนสัตว์ (Wool): ขนแกะเป็นวัสดุสำคัญในเกม ใช้ในการสร้าง เตียง, เสื้อคลุม (Carpet), ป้าย (Banner) และการย้อมสี
+แหล่งของอาหาร: การฆ่าแกะจะให้ เนื้อดิบ (Raw Mutton) ซึ่งสามารถย่างเพื่อให้ได้ เนื้อย่าง (Cooked Mutton) เป็นแหล่งอาหารที่มีประโยชน์
+การเลี้ยงและผสมพันธุ์: แกะสามารถเลี้ยงและผสมพันธุ์ได้โดยใช้ข้าวสาลี ทำให้ผู้เล่นสามารถสร้างฟาร์มแกะและเก็บขนแกะได้ง่าย
+การตกแต่ง: การย้อมสีขนแกะทำให้ผู้เล่นสามารถตกแต่งสิ่งต่างๆ ด้วยขนแกะสีต่างๆ ใช้ในการสร้างเสื้อผ้า หรือการตกแต่งบ้าน
+การเปลี่ยนสีของขน: ผู้เล่นสามารถย้อมสีขนของแกะได้โดยใช้สารย้อมสี ทำให้ขนแกะมีสีต่างๆ ตามต้องการ
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>

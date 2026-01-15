@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendly</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            overflow-y: scroll;
+            padding-bottom: 50px;
+            transition: background 0.5s ease, transform 0.5s ease;
+            background: url('your-image22.png') no-repeat center center/cover;
+        }
+
+        .title {
+            font-size: 8rem;
+            font-weight: bold;
+            color: white;
+            text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.7);
+            position: absolute;
+            top: 2%;  
+            left: 5%;
+            transition: top 0.5s ease;
+        }
+
+        .search-bar {
+            position: fixed;
+            top: 20px;
+            right: 3%;
+            background: rgba(50, 50, 50, 0.8);
+            width: 350px;
+            height: 60px;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            z-index: 10;
+        }
+
+        .search-bar input {
+            border: none;
+            background: none;
+            color: white;
+            outline: none;
+            flex: 1;
+            font-size: 1.2rem;
+        }
+
+        .search-bar svg {
+            width: 25px;
+            height: 25px;
+            fill: gray;
+            margin-right: 15px;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 25%;
+            right: 3%;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            z-index: 10;
+            background: rgba(50, 50, 50, 0.8);
+            padding: 10px 20px;
+            border-radius: 30px;
+            transition: background 0.3s ease;
+        }
+
+        .back-button:hover {
+            background: rgba(80, 80, 80, 0.9);
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            width: 80%;
+            margin-top: 200px;
+            grid-template-rows: repeat(3, 1fr);
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease;
+        }
+
+        .list-button {
+            background: rgba(50, 50, 50, 0.8);
+            color: white;
+            font-size: 2.5rem;
+            font-weight: bold;
+            padding: 80px 40px;
+            border-radius: 50px;
+            text-align: center;
+            cursor: pointer;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+            transition: transform 0.2s ease, background 0.2s ease;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .list-button:hover {
+            background: rgba(80, 80, 80, 0.9);
+            transform: scale(1.05);
+        }
+
+        .list-button img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .list-button .label {
+            position: relative;
+            z-index: 1;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="title">Neutral</div>
+
+    <div class="search-bar">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M21.71 20.29l-4.58-4.59A8.45 8.45 0 0 0 19 10.5 8.5 8.5 0 1 0 10.5 19a8.45 8.45 0 0 0 5.2-1.87l4.59 4.58a1 1 0 0 0 1.41-1.41zM10.5 17A6.5 6.5 0 1 1 17 10.5 6.51 6.5 0 0 1 10.5 17z"/>
+        </svg>
+        <input type="text" placeholder="Search...">
+    </div>
+
+    <div class="back-button" onclick="goBack()">Back</div>
+
+    <div class="button-grid" id="first-page">
+        <div class="list-button" data-page="Iron golem data.html">
+            <img src="your-image12.png">
+            <div class="label">Iron Golem</div>
+        </div>
+        <div class="list-button" data-page="Wolf data.html">
+            <img src="your-image23.png">
+            <div class="label">Wolf</div>
+        </div>
+        <div class="list-button" data-page="Llama data.html">
+            <img src="your-image24.png">
+            <div class="label">Llama</div>
+        </div>
+        <div class="list-button" data-page="Polar Bear data.html">
+            <img src="your-image25.png">
+            <div class="label">Polar Bear</div>
+        </div>
+        <div class="list-button" data-page="Bee data.html">
+            <img src="your-image27.png">
+            <div class="label">Bee</div>
+        </div>
+        <div class="list-button" data-page="Panda data.html">
+            <img src="your-image28.png">
+            <div class="label">Panda</div>
+        </div>
+        <div class="list-button" data-page="Dolphin data.html">
+            <img src="your-image29.png">
+            <div class="label">Dolphin</div>
+        </div>
+        <div class="list-button" data-page="Goat data.html">
+            <img src="your-image30.png">
+            <div class="label">Goat</div>
+        </div>
+        <div class="list-button" data-page="Trader Llama data.html">
+            <img src="your-image31.png">
+            <div class="label">Trader Llama</div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.list-button').forEach(button => {
+            button.addEventListener('click', function() {
+                let targetPage = this.getAttribute('data-page');
+                document.body.style.transition = "opacity 0.5s ease-out";
+                document.body.style.opacity = "0";
+        
+                setTimeout(function() {
+                    window.location.href = targetPage;
+                }, 500);
+            });
+        });
+    
+        function searchButton() {
+            const query = document.querySelector('.search-bar input').value.toLowerCase();
+            const allButtons = document.querySelectorAll('.list-button');
+            
+            let foundAny = false;
+    
+            allButtons.forEach(button => {
+                const label = button.querySelector('.label').textContent.toLowerCase();
+                if (label.includes(query)) {
+                    button.style.display = 'block';
+                    foundAny = true;
+                } else {
+                    button.style.display = 'none';
+                }
+            });
+    
+            if (foundAny) {
+                const visibleButton = document.querySelector('.list-button[style="display: block;"]');
+                if (visibleButton) {
+                    visibleButton.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            }
+        }
+    
+        document.querySelector('.search-bar input').addEventListener('input', function() {
+            searchButton();
+        });
+    
+        document.querySelector('.search-bar input').addEventListener('keydown', function(event) {
+            if (event.key === 'Enter') {
+                searchButton();
+            }
+        });
+    
+        function goBack() {
+            window.location.href = "choice.html";
+        }
+    </script>
+    

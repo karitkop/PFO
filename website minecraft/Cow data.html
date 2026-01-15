@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Kanit', sans-serif;
+            opacity: 1; 
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .fade-out {
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function goBack() {
+            document.body.classList.add("fade-out"); 
+            setTimeout(() => {
+                window.location.href = "Friendly.html";
+            }, 500);
+        }
+    </script>
+</head>
+<body class="bg-cover bg-center min-h-screen flex items-center justify-center px-10" style="background-image: url('your-image13.png');">
+
+    <h1 class="absolute top-1 left-40 text-white text-[10rem] font-bold uppercase drop-shadow-lg">
+        Cow
+    </h1>
+
+    <div class="absolute left-40 top-60 w-[600px] h-[600px] border-4 border-white rounded-lg overflow-hidden shadow-2xl">
+        <img src="your-image34.png" alt="Iron Golem" class="w-full h-full object-contain">
+    </div>
+
+    <div class="relative max-w-4xl w-full bg-black/50 p-4 rounded-lg shadow-lg text-white ml-[850px]">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">เรื่องราว : Cow</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    Minecraft Alpha (2010-2011): วัวถูกเพิ่มเข้ามาในเกมในช่วง เวอร์ชัน Alpha โดยเป็นม็อบที่มีบทบาทสำคัญในช่วงแรก วัวได้รับการพัฒนาให้เป็นสัตว์ที่ผู้เล่นสามารถเลี้ยงและเก็บทรัพยากรได้
+ก่อนที่วัวจะถูกเพิ่มเข้ามาใน Minecraft ในช่วงแรกๆ ผู้เล่นยังไม่สามารถเลี้ยงสัตว์ประเภทนี้ได้ง่าย แต่เมื่อวัวถูกเพิ่มเข้ามาในเกมมันก็ได้รับความนิยมอย่างมาก เนื่องจากมันให้ เนื้อวัว (Beef) และ น้ำนม (Milk) ที่มีประโยชน์ในหลายๆ ด้าน 
+                </p>
+            </div>
+
+            <div class="bg-white/20 p-6 rounded-md">
+                <h2 class="text-3xl font-bold text-white">ข้อมูลภายในเกม :</h2>
+                <p class="text-lg mt-2 leading-relaxed">
+                    แหล่งอาหาร: วัวให้เนื้อวัว (Raw Beef) ที่สามารถนำไปย่างเป็นสเต็ก (Cooked Beef) ซึ่งมีค่าพลังชีวิตสูงสุด
+แหล่งของน้ำนม: น้ำนมจากวัวสามารถใช้ทำอาหารเช่น เค้ก หรือใช้ล้างสถานะผิดปกติจากการดื่ม
+แหล่งของหนังวัว: หนังวัวที่ได้จากการฆ่าวัวใช้ในการ Crafting อุปกรณ์ต่างๆ เช่น ชุดเกราะหนัง กระเป๋า และหนังสือ
+การเลี้ยงและผสมพันธุ์: วัวสามารถเลี้ยงและผสมพันธุ์ได้ง่าย ทำให้ผู้เล่นสามารถเพิ่มจำนวนวัวและสร้างฟาร์มวัวเพื่อผลผลิตได้อย่างต่อเนื่อง
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goBack()" class="mt-6 bg-gray-800 px-8 py-4 rounded-full text-white uppercase text-xl hover:bg-gray-700 w-full transition-all duration-300 ease-in-out">
+            Back
+        </button>
+    </div>
+
+</body>
+</html>
